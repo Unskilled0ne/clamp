@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `clamp` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # clamp
 
 **Regex validation anchored with `re.fullmatch` — half-anchored bypasses proven blocked both ways in CI.**
